@@ -1,11 +1,33 @@
-<div align="center">
+# KMS AUTO TRADERS
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Official Android application repository for **KMS AUTO TRADERS**, built with Kotlin and Jetpack Compose (Material 3).
 
-  <h1>Built with AI Studio</h2>
+## Project Structure
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- `app/src/main/java/com/example/` — Kotlin source files and Compose UI theme (`ui/theme/`)
+- `app/src/main/res/` — Android resources, strings, themes, and drawables
+- `app/build.gradle.kts` — App module Gradle configuration and dependencies
+- `gradle/libs.versions.toml` — Centralized dependency version catalog
+- `.env.example` — Environment variable template for local configuration
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Brand Assets & Setup
 
-</div>
+- **Official Logo:** Place the official **KMS AUTO TRADERS** logo asset in `app/src/main/res/drawable/` so it can be referenced as a single reusable resource across the app.
+- **Secrets & API Keys:** Never commit real keys or credentials. Copy `.env.example` to `.env` for local use or configure keys through the **Secrets** panel in Google AI Studio.
+
+## Building & Testing
+
+```bash
+# Build debug APK
+gradle assembleDebug
+
+# Run local unit and Robolectric tests
+gradle :app:testDebugUnitTest
+```
+
+## Security & Version Control
+
+Files ignored by `.gitignore` (and not pushed to GitHub) include:
+- `.env` and `local.properties`
+- `debug.keystore` and any release `.jks`/`.keystore` files
+- `.gradle/`, `.kotlin/`, `build/`, and IDE configuration caches
